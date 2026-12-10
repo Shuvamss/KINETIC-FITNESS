@@ -88,6 +88,48 @@ img {
 .delay-3 {
   animation-delay: 0.45s;
 }
+/* ==========================================================================
+   CROSS-PAGE NAVIGATION TRANSITIONS (Pure CSS View Transitions + Main Reveal)
+   ========================================================================== */
+@view-transition {
+  navigation: auto;
+}
+
+@keyframes pageOut {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes pageIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+::view-transition-old(root) {
+  animation: pageOut 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+::view-transition-new(root) {
+  animation: pageIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Smooth entrance on <main> for every page load */
+main {
+  animation: pageIn 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
 
 /* ==========================================================================
    4. FROSTED DARK STICKY NAVIGATION (Flexbox)
