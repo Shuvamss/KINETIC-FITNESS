@@ -643,7 +643,7 @@ main {
 }
 
 /* ==========================================================================
-   9. MINIMALIST DARK DATA TABLE WITH ROW HOVER
+   9. MINIMALIST DARK DATA TABLE & PROGRESSION NOTES
    ========================================================================== */
 .table-wrapper {
   overflow-x: auto;
@@ -691,6 +691,51 @@ main {
 
 .minimal-table tr:last-child td {
   border-bottom: none;
+}
+
+.table-sub {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--text-muted);
+  margin-top: 0.2rem;
+}
+
+.detailed-matrix td {
+  vertical-align: top;
+  font-size: 0.92rem;
+}
+
+.detailed-matrix strong {
+  color: var(--text-primary);
+}
+
+.matrix-notes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.note-box {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-left: 2px solid var(--accent);
+  border-radius: var(--radius-sm);
+  padding: 1.35rem 1.5rem;
+}
+
+.note-box .card-number {
+  margin-bottom: 0.45rem;
+}
+
+.note-box p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.note-box strong {
+  color: var(--text-primary);
 }
 
 /* ==========================================================================
@@ -896,7 +941,8 @@ main {
   .metrics-bar,
   .card-grid,
   .media-grid,
-  .split-layout {
+  .split-layout,
+  .matrix-notes {
     grid-template-columns: 1fr;
   }
 
