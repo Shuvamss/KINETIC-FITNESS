@@ -674,5 +674,45 @@ img {
     text-align: center;
   }
 }
+/* ==========================================================================
+   HIGH-VISIBILITY CONTINUOUS ANIMATIONS
+   ========================================================================== */
+@keyframes neonBorderGlow {
+  0%,
+  100% {
+    border-color: #27272a;
+    box-shadow: 0 0 18px rgba(132, 204, 22, 0.12);
+  }
+  50% {
+    border-color: #84cc16;
+    box-shadow: 0 0 32px rgba(132, 204, 22, 0.42);
+  }
+}
+
+@keyframes textShimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+/* Continuous glowing sage border around the Hero Photo */
+.hero-media {
+  animation: clipReveal 1s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both,
+             subtleFloat 4s ease-in-out 1.2s infinite,
+             neonBorderGlow 3.5s ease-in-out infinite;
+}
+
+/* Animated metallic-to-sage shimmer on the main H1 headline */
+.hero h1 {
+  background: linear-gradient(90deg, #fafafa 0%, #84cc16 50%, #fafafa 100%);
+  background-size: 200% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: textShimmer 5s linear infinite;
+}
 
 
