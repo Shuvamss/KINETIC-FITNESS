@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KINETIC — Coaching &amp; Inquiries</title>
+  <title>VERVE. — Coaching &amp; Inquiries</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class="site-header">
+  <header class="site-header animate-fade">
     <div class="container nav-wrapper">
-      <a href="index.html" class="logo">KINETIC.</a>
+      <a href="index.html" class="logo">VERVE.</a>
       <nav aria-label="Main Navigation">
         <ul class="nav-links">
           <li><a href="index.html">Overview</a></li>
@@ -23,28 +23,40 @@
   </header>
 
   <main>
-    <section class="page-header container">
+    <section class="page-header container animate-slide-up">
       <span class="eyebrow">Get Started</span>
       <h1>Coaching &amp; Inquiries</h1>
-      <p class="hero-subtitle">Have a question about structuring your weekly routine? Send a note below.</p>
+      <p class="hero-subtitle">Have a question about structuring your weekly gym split or nutrition targets? Reach out directly or send a note below.</p>
     </section>
 
-    <section class="container section-block">
+    <section class="container section-block animate-slide-up delay-1">
       <div class="split-layout">
         <div class="contact-info">
-          <h2>Studio Details</h2>
+          <h2>Coach &amp; Studio Details</h2>
           <p class="muted-text">Responses are typically sent within 24 hours on weekdays.</p>
+
+          <div class="info-item">
+            <span class="card-number">HEAD COACH</span>
+            <p>Shuvam Shahi</p>
+          </div>
+
+          <div class="info-item">
+            <span class="card-number">WHATSAPP</span>
+            <p><a class="contact-link" href="https://wa.me/358417974980" target="_blank" rel="noopener noreferrer">+358 41 797 4980</a></p>
+          </div>
+
+          <div class="info-item">
+            <span class="card-number">EMAIL</span>
+            <p><a class="contact-link" href="mailto:shuvamshahithakuri@gmail.com">shuvamshahithakuri@gmail.com</a></p>
+          </div>
+
           <div class="info-item">
             <span class="card-number">LOCATION</span>
             <p>Espoo &amp; Helsinki, Finland</p>
           </div>
-          <div class="info-item">
-            <span class="card-number">HOURS</span>
-            <p>Mon – Fri, 08:00 – 18:00 EET</p>
-          </div>
         </div>
 
-        <form class="minimal-form" action="#" method="post">
+        <form class="minimal-form" action="mailto:shuvamshahithakuri@gmail.com" method="post" enctype="text/plain">
           <div class="form-group">
             <label for="full-name">Full Name</label>
             <input type="text" id="full-name" name="full-name" placeholder="Alex Lindqvist" required>
@@ -58,27 +70,51 @@
           <div class="form-group">
             <label for="goal">Primary Focus</label>
             <select id="goal" name="goal">
-              <option value="strength">Strength &amp; Muscle Building</option>
-              <option value="endurance">Running &amp; Cardiovascular Base</option>
-              <option value="nutrition">Nutrition &amp; Daily Habits</option>
+              <option value="strength">Strength &amp; Hypertrophy Split</option>
+              <option value="endurance">Zone 2 Conditioning &amp; Running</option>
+              <option value="nutrition">Gym Nutrition &amp; Macro Targets</option>
             </select>
           </div>
 
           <div class="form-group">
             <label for="message">Message</label>
-            <textarea id="message" name="message" rows="4" placeholder="Tell us briefly about your current routine..." required></textarea>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us briefly about your current gym routine..." required></textarea>
           </div>
 
           <button type="submit" class="btn btn-primary">Send Inquiry</button>
         </form>
       </div>
     </section>
+
+    <section class="container section-block animate-slide-up delay-2">
+      <div class="section-header">
+        <h2>Common Gym Questions</h2>
+        <p>Quick answers about progressive overload, equipment, and weekly programming.</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Do I need a full commercial gym membership?</summary>
+          <p>No. Every program can be adapted for a standard commercial gym, a basic dumbbell setup, or bodyweight training.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>How do I know when to increase weights?</summary>
+          <p>Use double progression: once you can complete all prescribed sets at the top of the rep range with 1–2 reps in reserve and clean form, add 2.5 kg next session.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>How many days per week do I need to train?</summary>
+          <p>Four focused sessions of 45–55 minutes are enough to build steady strength, muscle, and cardiovascular endurance.</p>
+        </details>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer animate-fade">
     <div class="container footer-inner">
-      <span class="logo">KINETIC.</span>
-      <p>&copy; 2026 Kinetic Studio. Designed with semantic HTML5 &amp; CSS3.</p>
+      <span class="logo">VERVE.</span>
+      <p>&copy; 2026 Verve Movement Studio by Shuvam Shahi.</p>
     </div>
   </footer>
 
